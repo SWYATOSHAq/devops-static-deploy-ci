@@ -24,7 +24,10 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: python -m pip install -r requirements.txt -r requirements-dev.txt
 
       - name: Run Pylint
         run: pylint --enable=W0612 --fail-on=W0612 src/calculator.py
+
+      - name: Validate documentation
+        run: mkdocs build --strict --site-dir /tmp/docs-site
