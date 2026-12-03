@@ -27,7 +27,7 @@ jobs:
         run: python -m pip install -r requirements.txt -r requirements-dev.txt
 
       - name: Run Pylint
-        run: pylint --enable=W0612 --fail-on=W0612 src/calculator.py
+        run: pylint --enable=W0612 --fail-on=W0612 src/calculator.py src/status.py
 
       - name: Validate documentation
         run: mkdocs build --strict --site-dir /tmp/docs-site
