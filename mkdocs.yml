@@ -1,0 +1,8 @@
+site_name: Документация DevOps
+nav:
+  - Главная: index.md
+  - Эксплуатация: runbook.md
+  - Журнал инцидентов: incidents.md
+validation:
+  links:
+    not_found: warn
