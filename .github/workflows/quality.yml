@@ -27,4 +27,4 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run Pylint
-        run: pylint src/calculator.py
+        run: pylint --fail-on=W0612 src/calculator.py
